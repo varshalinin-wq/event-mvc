@@ -1,0 +1,22 @@
+:root {
+  --ink: #0f172a;
+  --muted: #64748b;
+  --surface: #ffffff;
+  --surface-2: #f8f4ea;
+  --accent: #0ea5a4;
+  --accent-2: #f59e0b;
+}
+
+body {
+  color: var(--ink);
+}
+
+.bg-grid {
+  background-image: linear-gradient(transparent 23px, rgba(15, 23, 42, 0.04) 24px),
+    linear-gradient(90deg, transparent 23px, rgba(15, 23, 42, 0.04) 24px);
+  background-size: 24px 24px;
+}
+
+.js-card {
+  will-change: transform, opacity;
+}
